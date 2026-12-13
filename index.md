@@ -12,14 +12,18 @@ title: Ansible K8S Nodes
 [![GitHub Pages Status](https://img.shields.io/github/actions/workflow/status/edwardtheharris/ansible-k8s-ca/pages.yml?branch=main&style=flat-square&logo=githubpages&label=GitHub%20Pages)](https://edwardtheharris.github.io/ansible-k8s-ca/)
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/edwardtheharris/ansible-k8s-ca/shell.yml?branch=main&style=flat-square&logo=gnubash&label=ShellCheck)
 
+```{index} ansible; roles
+```
+
+## Galaxy
+
 ```{toctree}
-:caption: Roles
-:maxdepth: 3
+:caption: Ansible Galaxy
 
 roles/index
 ```
 
-```{index} ansible; roles
+```{index} ansible; galaxy
 ```
 
 ```{toctree}

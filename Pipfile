@@ -12,19 +12,17 @@ cryptography = ">=43.0.1"
 gitpython = "*"
 loguru = "*"
 paramiko = "*"
+pip = "*"
 pipenv = "*"
 redis = "*"
-pip = "*"
 
 [dev-packages]
-molecule = "*"
+antsibull-changelog = "*"
+docker = "*"
+myst-parser = {extras = ["linkify"], version = "*"}
 pytest = "*"
 pytest-cov = "*"
-
-[docs]
-myst-parser = {extras = ["linkify"], version = "*"}
 sphinx = "*"
-sphinx-ansible = "*"
 sphinx-autobuild = "*"
 sphinx-book-theme = "*"
 sphinx-copybutton = "*"

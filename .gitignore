@@ -1,4 +1,7 @@
 _build/
+*.gpg
+*.xml
+.ansible/
 .venv/
 .vscode/
 .secret/
@@ -6,3 +9,4 @@ _build/
 .gnupg
 *.log
 reflog
+collections/
